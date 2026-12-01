@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causal-ad-uplift"
+version = "0.1.0"
+description = "Causal marketing uplift modeling (S/T/X/DR-Learners) + Multimodal Vision Ad Creative Analyzer"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "scipy>=1.14",
+    "pydantic>=2.9",
+    "pillow>=10.4",
+    "google-genai>=1.0",
+    "python-dotenv>=1.0",
+    "streamlit>=1.40",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
