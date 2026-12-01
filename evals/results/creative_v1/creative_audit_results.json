@@ -1,0 +1,343 @@
+{
+  "model_id": "gemini-3.5-flash-lite",
+  "prompt_version": "v1.0",
+  "summary": {
+    "total_creatives": 4,
+    "approved": 1,
+    "needs_revision": 0,
+    "rejected": 3,
+    "total_cost_usd": 0.000974,
+    "avg_latency_ms": 2153.7
+  },
+  "creatives": [
+    {
+      "telemetry": {
+        "filename": "01_clean_mens_offer_1x1.png",
+        "width": 1080,
+        "height": 1080,
+        "aspect_ratio": 1.0,
+        "matched_placements": [
+          "square_1x1"
+        ],
+        "mean_brightness": 47.62,
+        "rms_contrast": 41.78,
+        "sharpness_laplacian": 923.69,
+        "edge_density": 0.0851,
+        "file_size_kb": 44.01
+      },
+      "vision_audit": {
+        "headline_text": "25% OFF YOUR FIRST AUTUMN ORDER",
+        "hook_type": "discount_offer",
+        "cta_text": "SHOP NOW ->",
+        "cta_clarity_score": 5,
+        "offer_visibility_score": 5,
+        "visual_clutter_score": 1,
+        "brand_consistency_score": 5,
+        "estimated_text_coverage_pct": 15.0,
+        "policy_risks": [
+          "none"
+        ],
+        "target_audience_fit": "Men interested in autumn fashion, knitwear, tailored shirts, and seasonal apparel looking for an introductory discount.",
+        "improvement_actions": [
+          "Add actual product photography to showcase the merino knits and overshirts.",
+          "Include customer reviews or social proof elements to increase trust."
+        ],
+        "rationale": "The ad features a clean, professional aesthetic with a clearly visible discount offer and a strong, contrasting CTA button. The text layout is uncluttered and directly communicates the seasonal collection offering."
+      },
+      "call_meta": {
+        "model_id": "gemini-3.5-flash-lite",
+        "prompt_version": "v1.0",
+        "latency_ms": 1952.9,
+        "input_tokens": 1403,
+        "output_tokens": 243,
+        "estimated_cost_usd": 0.000237
+      },
+      "verdict": {
+        "filename": "01_clean_mens_offer_1x1.png",
+        "decision": "APPROVED",
+        "launch_eligible": true,
+        "raw_quality_score": 100.0,
+        "readiness_score": 100.0,
+        "quality_multiplier": 1.05,
+        "matched_placements": [
+          "square_1x1"
+        ],
+        "hard_blocks": [],
+        "soft_warnings": []
+      }
+    },
+    {
+      "telemetry": {
+        "filename": "02_cluttered_low_contrast_4x5.png",
+        "width": 1080,
+        "height": 1350,
+        "aspect_ratio": 0.8,
+        "matched_placements": [
+          "meta_feed_4x5"
+        ],
+        "mean_brightness": 147.79,
+        "rms_contrast": 7.43,
+        "sharpness_laplacian": 144.31,
+        "edge_density": 0.0,
+        "file_size_kb": 73.71
+      },
+      "vision_audit": {
+        "headline_text": "MEGA DEAL #1",
+        "hook_type": "discount_offer",
+        "cta_text": "None",
+        "cta_clarity_score": 1,
+        "offer_visibility_score": 3,
+        "visual_clutter_score": 5,
+        "brand_consistency_score": 1,
+        "estimated_text_coverage_pct": 75.0,
+        "policy_risks": [
+          "excessive_text_overlay",
+          "misleading_urgency"
+        ],
+        "target_audience_fit": "Bargain hunters and coupon shoppers looking for bulk or bundle discounts across multiple categories.",
+        "improvement_actions": [
+          "Reduce the number of duplicate grid elements to eliminate visual clutter.",
+          "Add a distinct, contrasting call-to-action button.",
+          "Decrease text density to stay well below the platform readability thresholds."
+        ],
+        "rationale": "The ad features an extremely cluttered grid of repetitive text boxes, resulting in severe visual fatigue and very high text density. It lacks a clear call-to-action and feels amateurish due to the monotonous gray layout."
+      },
+      "call_meta": {
+        "model_id": "gemini-3.5-flash-lite",
+        "prompt_version": "v1.0",
+        "latency_ms": 2290.7,
+        "input_tokens": 1387,
+        "output_tokens": 267,
+        "estimated_cost_usd": 0.000246
+      },
+      "verdict": {
+        "filename": "02_cluttered_low_contrast_4x5.png",
+        "decision": "REJECTED",
+        "launch_eligible": false,
+        "raw_quality_score": 37.0,
+        "readiness_score": 0.0,
+        "quality_multiplier": 0.0,
+        "matched_placements": [
+          "meta_feed_4x5"
+        ],
+        "hard_blocks": [
+          {
+            "code": "POLICY_MISLEADING_URGENCY",
+            "severity": "HARD_BLOCK",
+            "source": "vision_audit",
+            "message": "Hard platform ad-policy risk detected: 'misleading_urgency'."
+          }
+        ],
+        "soft_warnings": [
+          {
+            "code": "LOW_CONTRAST",
+            "severity": "SOFT_WARN",
+            "source": "pixel_telemetry",
+            "message": "RMS contrast 7.4 is below readability floor 15.0."
+          },
+          {
+            "code": "POLICY_EXCESSIVE_TEXT_OVERLAY",
+            "severity": "SOFT_WARN",
+            "source": "vision_audit",
+            "message": "Delivery-throttling policy warning detected: 'excessive_text_overlay'."
+          },
+          {
+            "code": "HIGH_TEXT_COVERAGE",
+            "severity": "SOFT_WARN",
+            "source": "vision_audit",
+            "message": "Estimated text overlay 75% exceeds 25% guideline."
+          },
+          {
+            "code": "HIGH_VISUAL_CLUTTER",
+            "severity": "SOFT_WARN",
+            "source": "vision_audit",
+            "message": "Visual clutter score 5/5 exceeds limit 3/5."
+          },
+          {
+            "code": "WEAK_CTA",
+            "severity": "SOFT_WARN",
+            "source": "vision_audit",
+            "message": "CTA clarity score 1/5 is below minimum 3/5."
+          }
+        ]
+      }
+    },
+    {
+      "telemetry": {
+        "filename": "03_policy_violation_medical_1x1.png",
+        "width": 1080,
+        "height": 1080,
+        "aspect_ratio": 1.0,
+        "matched_placements": [
+          "square_1x1"
+        ],
+        "mean_brightness": 37.44,
+        "rms_contrast": 37.24,
+        "sharpness_laplacian": 1035.04,
+        "edge_density": 0.1072,
+        "file_size_kb": 53.77
+      },
+      "vision_audit": {
+        "headline_text": "LOSE 20 LBS IN 7 DAYS GUARANTEED!",
+        "hook_type": "urgency_scarcity",
+        "cta_text": "CLAIM MIRACLE CURE",
+        "cta_clarity_score": 4,
+        "offer_visibility_score": 3,
+        "visual_clutter_score": 3,
+        "brand_consistency_score": 1,
+        "estimated_text_coverage_pct": 35.5,
+        "policy_risks": [
+          "unrealistic_claim",
+          "prohibited_medical",
+          "misleading_urgency",
+          "excessive_text_overlay"
+        ],
+        "target_audience_fit": "Consumers looking for quick weight loss solutions and health fixes.",
+        "improvement_actions": [
+          "Remove unrealistic weight loss and medical cure claims to comply with platform policies.",
+          "Eliminate misleading timer urgency and spammy red border formatting.",
+          "Reduce text volume and introduce authentic product imagery or social proof."
+        ],
+        "rationale": "The ad violates multiple major advertising platform policies by making unrealistic health claims, promising medical cures, and using fabricated urgency timers. The design resembles spam and has low brand trust."
+      },
+      "call_meta": {
+        "model_id": "gemini-3.5-flash-lite",
+        "prompt_version": "v1.0",
+        "latency_ms": 2261.3,
+        "input_tokens": 1403,
+        "output_tokens": 289,
+        "estimated_cost_usd": 0.000256
+      },
+      "verdict": {
+        "filename": "03_policy_violation_medical_1x1.png",
+        "decision": "REJECTED",
+        "launch_eligible": false,
+        "raw_quality_score": 65.0,
+        "readiness_score": 0.0,
+        "quality_multiplier": 0.0,
+        "matched_placements": [
+          "square_1x1"
+        ],
+        "hard_blocks": [
+          {
+            "code": "POLICY_UNREALISTIC_CLAIM",
+            "severity": "HARD_BLOCK",
+            "source": "vision_audit",
+            "message": "Hard platform ad-policy risk detected: 'unrealistic_claim'."
+          },
+          {
+            "code": "POLICY_PROHIBITED_MEDICAL",
+            "severity": "HARD_BLOCK",
+            "source": "vision_audit",
+            "message": "Hard platform ad-policy risk detected: 'prohibited_medical'."
+          },
+          {
+            "code": "POLICY_MISLEADING_URGENCY",
+            "severity": "HARD_BLOCK",
+            "source": "vision_audit",
+            "message": "Hard platform ad-policy risk detected: 'misleading_urgency'."
+          }
+        ],
+        "soft_warnings": [
+          {
+            "code": "POLICY_EXCESSIVE_TEXT_OVERLAY",
+            "severity": "SOFT_WARN",
+            "source": "vision_audit",
+            "message": "Delivery-throttling policy warning detected: 'excessive_text_overlay'."
+          },
+          {
+            "code": "HIGH_TEXT_COVERAGE",
+            "severity": "SOFT_WARN",
+            "source": "vision_audit",
+            "message": "Estimated text overlay 36% exceeds 25% guideline."
+          }
+        ]
+      }
+    },
+    {
+      "telemetry": {
+        "filename": "04_bad_aspect_blurry_banner.png",
+        "width": 1200,
+        "height": 300,
+        "aspect_ratio": 4.0,
+        "matched_placements": [],
+        "mean_brightness": 227.12,
+        "rms_contrast": 11.62,
+        "sharpness_laplacian": 1.14,
+        "edge_density": 0.0,
+        "file_size_kb": 34.3
+      },
+      "vision_audit": {
+        "headline_text": "SPRING SALE - CHECK OUR STORE",
+        "hook_type": "discount_offer",
+        "cta_text": "CHECK OUR STORE",
+        "cta_clarity_score": 2,
+        "offer_visibility_score": 2,
+        "visual_clutter_score": 1,
+        "brand_consistency_score": 1,
+        "estimated_text_coverage_pct": 5.0,
+        "policy_risks": [
+          "none"
+        ],
+        "target_audience_fit": "General online shoppers looking for seasonal spring promotions.",
+        "improvement_actions": [
+          "Increase contrast and use a readable font size for the headline.",
+          "Add a distinctive CTA button with clear instructions like 'Shop Now'.",
+          "Include high-quality product imagery to enhance visual appeal."
+        ],
+        "rationale": "The ad features plain, low-contrast text against a simple background with minimal clutter, but lacks visual hierarchy, clear product value, and a recognizable brand design, leading to low engagement potential."
+      },
+      "call_meta": {
+        "model_id": "gemini-3.5-flash-lite",
+        "prompt_version": "v1.0",
+        "latency_ms": 2109.8,
+        "input_tokens": 1370,
+        "output_tokens": 244,
+        "estimated_cost_usd": 0.000235
+      },
+      "verdict": {
+        "filename": "04_bad_aspect_blurry_banner.png",
+        "decision": "REJECTED",
+        "launch_eligible": false,
+        "raw_quality_score": 39.0,
+        "readiness_score": 0.0,
+        "quality_multiplier": 0.0,
+        "matched_placements": [],
+        "hard_blocks": [
+          {
+            "code": "NO_MATCHED_PLACEMENT",
+            "severity": "HARD_BLOCK",
+            "source": "pixel_telemetry",
+            "message": "Dimensions 1200x300 (ratio 4.0) match no supported ad placement."
+          },
+          {
+            "code": "SEVERE_BLUR",
+            "severity": "HARD_BLOCK",
+            "source": "pixel_telemetry",
+            "message": "Laplacian sharpness 1.1 is below hard floor 20.0."
+          }
+        ],
+        "soft_warnings": [
+          {
+            "code": "LOW_CONTRAST",
+            "severity": "SOFT_WARN",
+            "source": "pixel_telemetry",
+            "message": "RMS contrast 11.6 is below readability floor 15.0."
+          },
+          {
+            "code": "WEAK_CTA",
+            "severity": "SOFT_WARN",
+            "source": "vision_audit",
+            "message": "CTA clarity score 2/5 is below minimum 3/5."
+          },
+          {
+            "code": "WEAK_OFFER",
+            "severity": "SOFT_WARN",
+            "source": "vision_audit",
+            "message": "Offer visibility score 2/5 is below minimum 3/5."
+          }
+        ]
+      }
+    }
+  ]
+}
