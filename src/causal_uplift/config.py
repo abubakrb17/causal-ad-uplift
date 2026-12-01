@@ -14,7 +14,7 @@ HILLSTROM_URLS = (
     "Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv",
 )
 
-VISION_MODEL_ID = "gemini-2.5-flash-lite"
+VISION_MODEL_ID = "gemini-3.5-flash-lite"
 
 
 class CampaignEconomics(BaseModel):
